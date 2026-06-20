@@ -45,3 +45,6 @@ I'm rebuilding Blaze around one idea: **AI agents that run real business workflo
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shaxzodbek-uzb&show_icons=true&hide_border=true&theme=dark&count_private=true" height="160" alt="GitHub stats" />
 </p>
+
+<!-- profile readme -->
+
